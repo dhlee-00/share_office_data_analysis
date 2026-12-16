@@ -128,7 +128,7 @@
 - **Random Forest 채택 이유**: 다중공선성과 비선형 관계의 특성을 학습하는 앙상블 기반의 모델
 - **피처 중요도**: 【상위 변수와 해석】
 
-<img src="image/04_model_comparison.png" width="500" alt="모델별 PR-AUC 비교">
+<img src="image/03_model_comparison.png" width="500" alt="모델별 PR-AUC 비교">
 
 ### PART 3. 고전환·저전환 그룹 비교
 
@@ -139,6 +139,7 @@
 | 저전환 그룹 | 체험 첫날에 이용이 집중되고 이후 방문이 줄어듦 |
 | 고전환 그룹 | 체험 2~3일차까지 이용이 이어지고 저녁 시간대 반복 방문이 나타남 |
 
+<img src="image/04_group_pattern.png" width="700" alt="고전환·저전환 그룹의 일자별 방문 패턴">
 <img src="image/05_group_pattern.png" width="700" alt="고전환·저전환 그룹의 일자별 방문 패턴">
 
 #### 결론 및 인사이트
