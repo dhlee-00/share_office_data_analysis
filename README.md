@@ -106,7 +106,7 @@
 
 - 파생변수 간 상관관계와 다중공선성을 확인해 분산팽창지수(VIF) >= 10인 변수 중 상관관계가 높은 변수를 제거함
 
-<img src="image/02_derived_variables.png" width="500" alt="파생변수 상관관계">
+<img src="image/02_derived_variables.jpg" width="500" alt="파생변수 상관관계">
 
 ### PART 1. 가설 검증: 연속 방문과 결제 전환
 
